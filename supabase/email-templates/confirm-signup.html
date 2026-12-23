@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <title>Confirm your Ceylon Leaf account</title>
+    <style>
+      @media only screen and (max-width: 620px) {
+        .email-shell { width: 100% !important; }
+        .email-pad { padding: 30px 22px !important; }
+        .email-title { font-size: 30px !important; line-height: 36px !important; }
+      }
+    </style>
+  </head>
+  <body style="margin:0;padding:0;background-color:#f4f1e8;font-family:Arial,Helvetica,sans-serif;color:#25352d;-webkit-text-size-adjust:100%;">
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">
+      One quick step to finish setting up your Ceylon Leaf account.
+    </div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f4f1e8;width:100%;">
+      <tr>
+        <td align="center" style="padding:42px 14px;">
+          <table role="presentation" class="email-shell" width="600" cellspacing="0" cellpadding="0" border="0" style="width:600px;max-width:600px;border:1px solid #e3e6de;border-radius:24px;overflow:hidden;background-color:#fffefb;">
+            <tr>
+              <td style="padding:24px 34px;background-color:#1d4937;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td align="center" valign="middle" width="42" height="42" style="width:42px;height:42px;border-radius:14px;background-color:#40634f;color:#fffefb;font-size:20px;font-weight:bold;">✦</td>
+                    <td style="padding-left:12px;color:#fffefb;font-size:17px;font-weight:bold;letter-spacing:0.2px;">ceylon leaf</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="email-pad" style="padding:42px 46px 38px;">
+                <p style="margin:0 0 12px;color:#78916f;font-size:11px;line-height:16px;font-weight:bold;letter-spacing:1.6px;">ONE LAST STEP</p>
+                <h1 class="email-title" style="margin:0;color:#163329;font-size:36px;line-height:42px;font-weight:bold;letter-spacing:-0.8px;">Confirm your email</h1>
+                <p style="margin:18px 0 0;color:#56645b;font-size:15px;line-height:25px;">
+                  Thank you for joining Ceylon Leaf. Please confirm this email address to finish creating your account and keep your tea orders together.
+                </p>
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:28px 0 0;">
+                  <tr>
+                    <td align="center" bgcolor="#1d4937" style="border-radius:13px;background-color:#1d4937;">
+                      <a href="{{ .ConfirmationURL }}" target="_blank" style="display:inline-block;padding:15px 24px;border:1px solid #1d4937;border-radius:13px;color:#fffefb;font-size:14px;line-height:20px;font-weight:bold;text-decoration:none;">Confirm my email&nbsp; →</a>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin:24px 0 0;color:#748078;font-size:12px;line-height:19px;">
+                  If the button does not open, copy this link into your browser:
+                </p>
+                <p style="margin:8px 0 0;word-break:break-all;color:#1d4937;font-size:11px;line-height:18px;">
+                  <a href="{{ .ConfirmationURL }}" target="_blank" style="color:#1d4937;text-decoration:underline;">{{ .ConfirmationURL }}</a>
+                </p>
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin:30px 0 0;">
+                  <tr><td style="height:1px;background-color:#e3e6de;font-size:1px;line-height:1px;">&nbsp;</td></tr>
+                </table>
+                <p style="margin:20px 0 0;color:#748078;font-size:12px;line-height:19px;">
+                  If you did not create a Ceylon Leaf account, you can safely ignore this message.
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="padding:20px 24px 24px;background-color:#f9f8f3;color:#8a948b;font-size:10px;line-height:17px;">
+                <strong style="color:#45634e;letter-spacing:1px;">CEYLON LEAF</strong><br />
+                A slower kind of tea · Sri Lanka<br />
+                This is an automated account email. Please do not reply.
+              </td>
+            </tr>
+          </table>
+          <p style="margin:18px 0 0;color:#9ba39b;font-size:10px;line-height:16px;text-align:center;">Thoughtfully made for a moment of calm.</p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
